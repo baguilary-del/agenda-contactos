@@ -5,6 +5,34 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-image: url("./fondo_image.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+#lista {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0 0;
+}
+
+#lista li {
+  background: #f4f4f4;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#lista button {
+  margin-left: 8px;
+  padding: 4px 10px;
 }
 
 code {
